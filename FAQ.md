@@ -1,5 +1,3 @@
-# FAQ 
-
 ### How do I install this snap
 
 Once Metamask approves it, we will link to the installation here.
